@@ -21,7 +21,7 @@ diversity_analysis.nf — Computes phylogenetic trees and core alpha/beta divers
 
 functional_analysis.nf — Predicts microbial community functional potential (e.g., PICRUSt2 / KEGG pathway profiling).
 
-Workflow Stages
+## Workflow Stages
 
 Raw Reads & Metadata (data_importing.nf)
         │
@@ -33,15 +33,15 @@ Denoising & ASV/Feature Table Generation (denoising_dada2.nf / denoising_deblur.
         └──▶ Functional Pathway Prediction (functional_analysis.nf)
 
 
-Prerequisites
+## Prerequisites
 
-Nextflow (DSL2 enabled)
+**Nextflow** (DSL2 enabled)
 
-QIIME 2 environment (with qiime and plugins such as dada2, deblur, feature-classifier, diversity, and picrust2 installed)
+**QIIME 2**environment (with qiime and plugins such as dada2, deblur, feature-classifier, diversity, and picrust2 installed)
 
-Pre-trained Classifier (e.g., SILVA or Greengenes .qza matching your amplicon primer region)
+**Pre-trained Classifier** (e.g., SILVA or Greengenes .qza matching your amplicon primer region)
 
-How to Run
+**How to Run**
 
 Update the input/output paths in nextflow.config (or supply them as -- command-line parameters).
 
